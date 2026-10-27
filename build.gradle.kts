@@ -5,7 +5,7 @@ plugins {
 }
 
 dependencies {
-    // hotlibs
+    // hotlibs 
     implementation(platform(libs.hotlibs.platform))
     implementation(libs.hotlibs.streams)
     implementation(libs.hm.contract.pdl.avro)
