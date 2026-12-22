@@ -32,6 +32,13 @@ testing {
                 implementation(libs.hotlibs.test)
                 implementation(libs.kafka.streams.test.utils)
             }
+            targets.all {
+                testTask {
+                    systemProperties(
+                        "org.apache.avro.SERIALIZABLE_PACKAGES" to "no.nav.person"
+                    )
+                }
+            }
         }
     }
 }

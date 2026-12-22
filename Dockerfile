@@ -3,5 +3,4 @@ WORKDIR /app
 COPY build/libs/hm-personhendelse-all.jar app.jar
 ENV TZ="Europe/Oslo"
 EXPOSE 8080
-CMD ["-jar", "app.jar"]
-
+CMD ["-Dorg.apache.avro.SERIALIZABLE_PACKAGES=no.nav.person", "-jar", "app.jar"]
