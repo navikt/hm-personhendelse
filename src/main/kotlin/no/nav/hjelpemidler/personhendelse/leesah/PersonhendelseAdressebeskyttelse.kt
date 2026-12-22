@@ -27,7 +27,7 @@ data class PersonhendelseAdressebeskyttelseEvent(
     override val kilde: PersonhendelseEvent.Kilde,
     val fnr: Fødselsnummer,
     val gradering: Gradering?,
-    val opprettet: Instant = Instant.now(),
+    override val opprettet: Instant = Instant.now(),
     override val eventId: UUID = UUID.randomUUID(),
 ) : PersonhendelseEvent {
     constructor(fnr: Fødselsnummer, personhendelse: Personhendelse) : this(

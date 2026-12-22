@@ -10,6 +10,6 @@ import java.util.UUID
 data class SkjermetPersonStatusEvent(
     val fnr: Fødselsnummer,
     val skjermet: Boolean,
-    val opprettet: Instant = Instant.now(),
+    override val opprettet: Instant = Instant.now(),
     override val eventId: UUID = UUID.randomUUID(),
 ) : KafkaMessage
